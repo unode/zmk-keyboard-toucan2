@@ -1,0 +1,62 @@
+build:
+  image: zmkfirmware/zmk-build-arm:stable
+
+  cache:
+    key: zmk-west-dependencies
+    paths:
+      - .west/
+      - zmk/
+      - zephyr/
+      - modules/
+      - tools/
+      - bootloader/
+    policy: pull-push
+
+  script:
+    - |
+      if [ ! -f .west/config ]; then
+        west init -l config
+      fi
+
+    - west update --fetch-opt=--filter=tree:0
+    - west zephyr-export
+
+    # Left half, with ZMK Studio
+    - >
+      west build -s zmk/app -d build/left
+      -b seeeduino_xiao_ble
+      -S studio-rpc-usb-uart
+      --
+      -DBOARD_ROOT="$CI_PROJECT_DIR"
+      -DZMK_CONFIG="$CI_PROJECT_DIR/config"
+      -DSHIELD="toucan_left rgbled_adapter nice_view_gem"
+      -DCONFIG_ZMK_STUDIO=y
+
+    # Right half
+    - >
+      west build -s zmk/app -d build/right
+      -b seeeduino_xiao_ble
+      --
+      -DBOARD_ROOT="$CI_PROJECT_DIR"
+      -DZMK_CONFIG="$CI_PROJECT_DIR/config"
+      -DSHIELD="toucan_right rgbled_adapter"
+
+    # Settings reset
+    - >
+      west build -s zmk/app -d build/reset
+      -b seeeduino_xiao_ble
+      --
+      -DBOARD_ROOT="$CI_PROJECT_DIR"
+      -DZMK_CONFIG="$CI_PROJECT_DIR/config"
+      -DSHIELD=settings_reset
+
+  after_script:
+    - mkdir -p artifacts
+    - cp build/left/zephyr/zmk.uf2 artifacts/toucan_left.uf2
+    - cp build/right/zephyr/zmk.uf2 artifacts/toucan_right.uf2
+    - cp build/reset/zephyr/zmk.uf2 artifacts/settings_reset.uf2
+
+  artifacts:
+    when: on_success
+    paths:
+      - artifacts/
