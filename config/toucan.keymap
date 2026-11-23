@@ -12,6 +12,18 @@
 #define ADJ  3
 
 / {
+    macros {
+        macro_tap_once: macro_tap_once {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            tap-ms = <30>;
+            bindings =
+                <&macro_tap>,
+                <&macro_param_1to1>,
+                <&kp MACRO_PLACEHOLDER>;
+        };
+    };
+
     behaviors {
         hml: home_row_mod_left {
             compatible = "zmk,behavior-hold-tap";
@@ -50,6 +62,14 @@
 
             display-name = "Mod-Tap Tap-Prio";
         };
+
+        ht1: ht1 {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <300>;
+            bindings = <&macro_tap_once>, <&kp>;
+        };
     };
 
     conditional_layers {
@@ -70,7 +90,7 @@
             bindings = <
                 &kp ESC        &kp Q           &kp W          &kp E          &kp R           &kp T               &kp Y          &kp U          &kp I          &kp O            &kp P             &kp LGUI
                 &kp LSHFT      &hml LSHFT A    &hml LCTRL S   &hml LALT D    &hml LGUI F     &kp G               &kp H          &hmr RGUI J    &hmr RALT K    &hmr RCTRL L     &hmr RSHIFT SEMI  &kp SQT
-                &kp LCTRL      &kp Z           &mtt K_CUT X   &mtt K_COPY C  &mtt K_PASTE V  &mtt ESC B          &kp N          &kp M          &kp COMMA      &kp DOT          &kp FSLH          &kp RALT
+                &kp LCTRL      &kp Z           &ht1 K_CUT X   &ht1 K_COPY C  &ht1 K_PASTE V  &mtt ESC B          &kp N          &kp M          &kp COMMA      &kp DOT          &kp FSLH          &kp RALT
                                                               &kp TAB        &mo 1           &kp BSPC            &kp SPACE      &mo 2          &kp RET
             >;
         };
