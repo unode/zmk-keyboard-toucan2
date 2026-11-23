@@ -20,3 +20,8 @@ The linked trackpad module is based on https://github.com/geeksville/zmk_driver_
 ZMK code snippets are taken from the ZMK documentation under the MIT license.
 
 The embedded font QuinqueFive is designed by GGBotNet, licensed under under the SIL Open Font License, Version 1.1.
+
+# Usage
+
+To apply the firmware, double-tap the reset button, mount the new device and copy (drag & drop) the corresponding firmware for the half.
+If successful the drive will be automatically unmounted. See [the documentation](https://docs.beekeeb.com/toucan-keyboard/quick-start-keymap-and-firmware) for more info.
