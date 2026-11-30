@@ -63,12 +63,14 @@
             display-name = "Mod-Tap Tap-Prio";
         };
 
-        ht1: ht1 {
+        ht1: hold_tap_1 {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
             tapping-term-ms = <300>;
             bindings = <&macro_tap_once>, <&kp>;
+
+            display-name = "Mod-Tap 1-shot-release";
         };
     };
 
