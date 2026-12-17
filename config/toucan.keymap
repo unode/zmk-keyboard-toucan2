@@ -29,7 +29,7 @@
 
         combo_bt_clr {
             timeout-ms = <50>;
-            key-positions = <LT5 LB5>;  // Keys from include/toucan_key_labels_42.h
+            key-positions = <0 24>;     // Keys from include/toucan_key_labels_42.h
             layers = <2>;               // Restricted to NAV/Bluetooth layer index
             bindings = <&bt BT_CLR>;
         };
