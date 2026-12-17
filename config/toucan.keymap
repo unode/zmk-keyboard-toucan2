@@ -112,7 +112,7 @@
             display-name = "SYM";
             bindings = <
                 &trans          &kp EXCL         &kp AT            &kp HASH           &kp DLLR         &kp PRCNT           &kp CARET      &kp AMPS         &kp STAR           &kp LPAR          &kp RPAR        &trans
-                &trans          &hml LALT PLUS   &hml LCTRL MINUS  &hml LSHIFT UNDER  &hml LGUI EQUAL  &trans              &kp LBRC       &hmr RGUI LBKT   &hmr RSHIFT LPAR   &hmr RCTLR RPAR   &hmr RALT RBKT  &kp RBRC
+                &trans          &hml LALT PLUS   &hml LCTRL MINUS  &hml LSHIFT UNDER  &hml LGUI EQUAL  &trans              &kp LBRC       &hmr RGUI LBKT   &hmr RSHIFT LPAR   &hmr RCTRL RPAR   &hmr RALT RBKT  &kp RBRC
                 &trans          &trans           &kp BSLH          &kp PIPE           &kp FSLH         &trans              &kp GRAVE      &kp TILDE        &kp LT             &kp GT            &trans          &trans
                                                                    &trans             &trans           &trans              &trans         &trans           &trans
             >;
@@ -122,7 +122,7 @@
             display-name = "NAV";
             bindings = <
                 &trans          &kp N1           &kp N2            &kp N3             &kp N4           &kp N5              &kp N6         &kp N7           &kp N8             &kp N9            &kp N0          &trans
-                &studio_unlock  &trans           &trans            &trans             &trans           &trans              &kp LEFT       &hmr RGUI DOWN   &hmr RSHIFT UP     &hmr RCTLR RIGHT  &trans          &trans
+                &studio_unlock  &trans           &trans            &trans             &trans           &trans              &kp LEFT       &hmr RGUI DOWN   &hmr RSHIFT UP     &hmr RCTRL RIGHT  &trans          &trans
                 &trans          &bt BT_SEL 0     &bt BT_SEL 1      &bt BT_SEL 2       &bt BT_SEL 3     &bt BT_SEL 4        &trans         &trans           &trans             &trans            &trans          &trans
                                                                    &trans             &trans           &kp DEL             &trans         &trans           &trans
             >;
@@ -132,7 +132,7 @@
             display-name = "ADJ";
             bindings = <
                 &trans          &none            &kp F1            &kp F2             &kp F3           &kp F4              &kp C_VOL_DN   &kp C_MUTE       &kp C_VOL_UP       &kp PAUSE_BREAK   &kp PSCRN       &kp SLCK
-                &trans          &trans           &hml LCTRL F5     &hml LSHIFT F6     &hml LGUI F7     &kp F8              &kp HOME       &hmr RGUI PG_DN  &hmr RSHIFT PG_UP  &hmr RCTLR END    &hmr RALT DEL   &kp INS
+                &trans          &trans           &hml LCTRL F5     &hml LSHIFT F6     &hml LGUI F7     &kp F8              &kp HOME       &hmr RGUI PG_DN  &hmr RSHIFT PG_UP  &hmr RCTRL END    &hmr RALT DEL   &kp INS
                 &trans          &none            &kp F9            &kp F10            &kp F11          &kp F12             &trans         &trans           &trans             &trans            &trans          &trans
                                                                    &trans             &trans           &trans              &trans         &trans           &trans
             >;
