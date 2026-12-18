@@ -24,10 +24,10 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.8190671"
-     inkscape:cx="372.71853"
-     inkscape:cy="371.06933"
-     inkscape:current-layer="g148"
+     inkscape:zoom="1.4249545"
+     inkscape:cx="105.26652"
+     inkscape:cy="475.10288"
+     inkscape:current-layer="svg240"
      inkscape:document-units="mm"
      showgrid="false" />
   <style
@@ -191,7 +191,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect1" />
+           id="rect1"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -210,7 +211,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect2" />
+           id="rect2"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -229,7 +231,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect3" />
+           id="rect3"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -248,7 +251,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect4" />
+           id="rect4"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -267,7 +271,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect5" />
+           id="rect5"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -286,7 +291,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect6" />
+           id="rect6"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -305,7 +311,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect7" />
+           id="rect7"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -324,7 +331,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect8" />
+           id="rect8"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -343,7 +351,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect9" />
+           id="rect9"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -362,7 +371,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect10" />
+           id="rect10"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -381,7 +391,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect11" />
+           id="rect11"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -400,7 +411,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect12" />
+           id="rect12"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -419,7 +431,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect13" />
+           id="rect13"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -438,7 +451,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect14" />
+           id="rect14"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -462,7 +476,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect15" />
+           id="rect15"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -486,7 +501,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect17" />
+           id="rect17"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -510,7 +526,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect19" />
+           id="rect19"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -534,7 +551,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect21" />
+           id="rect21"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -553,7 +571,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect22" />
+           id="rect22"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -572,7 +591,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect23" />
+           id="rect23"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -596,7 +616,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect25" />
+           id="rect25"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -620,7 +641,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect27" />
+           id="rect27"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -644,7 +666,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect29" />
+           id="rect29"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -668,7 +691,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect31" />
+           id="rect31"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -687,7 +711,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect32" />
+           id="rect32"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -706,7 +731,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect33" />
+           id="rect33"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -725,7 +751,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect34" />
+           id="rect34"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -749,7 +776,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect36" />
+           id="rect36"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -773,7 +801,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect38" />
+           id="rect38"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -797,7 +826,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect40" />
+           id="rect40"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -821,7 +851,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect42" />
+           id="rect42"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -840,7 +871,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect43" />
+           id="rect43"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -859,7 +891,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect44" />
+           id="rect44"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -878,7 +911,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect45" />
+           id="rect45"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -897,7 +931,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect46" />
+           id="rect46"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -916,7 +951,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect47" />
+           id="rect47"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -935,7 +971,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect48" />
+           id="rect48"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -954,7 +991,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect49" />
+           id="rect49"
+           style="stroke:#72777f;stroke-opacity:1" />
         <a
            href="#SYM"
            id="a50">
@@ -978,7 +1016,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect50" />
+           id="rect50"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -997,7 +1036,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect51" />
+           id="rect51"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1016,7 +1056,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect52" />
+           id="rect52"
+           style="stroke:#72777f;stroke-opacity:1" />
         <a
            href="#NAV"
            id="a53">
@@ -1040,7 +1081,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect53" />
+           id="rect53"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1056,7 +1098,7 @@ path.combo { stroke: #7f7f7f; }
          height="80.397438"
          class="key"
          id="rect106-7-6-9-2-0"
-         style="fill:#f6f8fa;fill-opacity:1;stroke:#c9cccf;stroke-width:1.54611" />
+         style="fill:#f6f8fa;fill-opacity:1;stroke:#72777f;stroke-width:1.54611;stroke-opacity:1" />
     </g>
   </g>
   <g
@@ -1083,7 +1125,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect56" />
+           id="rect56"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1102,7 +1145,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect57" />
+           id="rect57"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1121,7 +1165,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect58" />
+           id="rect58"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1140,7 +1185,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect59" />
+           id="rect59"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1159,7 +1205,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect60" />
+           id="rect60"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1178,7 +1225,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect61" />
+           id="rect61"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1197,7 +1245,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect62" />
+           id="rect62"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1216,7 +1265,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect63" />
+           id="rect63"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1235,7 +1285,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect64" />
+           id="rect64"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1254,7 +1305,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect65" />
+           id="rect65"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1273,7 +1325,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect66" />
+           id="rect66"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1292,7 +1345,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect67" />
+           id="rect67"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1311,7 +1365,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect68" />
+           id="rect68"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1331,7 +1386,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect14-6"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1358,7 +1413,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect15-8"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1385,7 +1440,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect17-0"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1412,7 +1467,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect19-5"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1438,7 +1493,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect73" />
+           id="rect73"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1457,7 +1513,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect74" />
+           id="rect74"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1477,7 +1534,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect23-9"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1504,7 +1561,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect25-1"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1531,7 +1588,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect27-1"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1558,7 +1615,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect29-8"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1584,7 +1641,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect79" />
+           id="rect79"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1603,7 +1661,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect80" />
+           id="rect80"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1622,7 +1681,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect81" />
+           id="rect81"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1641,7 +1701,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect82" />
+           id="rect82"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1660,7 +1721,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect83" />
+           id="rect83"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1679,7 +1741,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect84" />
+           id="rect84"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1698,7 +1761,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect85" />
+           id="rect85"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1717,7 +1781,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect86" />
+           id="rect86"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1736,7 +1801,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect87" />
+           id="rect87"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1755,7 +1821,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect88" />
+           id="rect88"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1774,7 +1841,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect89" />
+           id="rect89"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1793,7 +1861,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect90" />
+           id="rect90"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1812,7 +1881,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect91" />
+           id="rect91"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1831,7 +1901,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect92" />
+           id="rect92"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1850,7 +1921,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key held"
-           id="rect93" />
+           id="rect93"
+           style="fill:#ffb0b0;fill-opacity:1;stroke:#72777f;stroke-opacity:1" />
       </g>
       <g
          transform="rotate(24,-359.1232,924.54869)"
@@ -1864,7 +1936,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect94" />
+           id="rect94"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1883,7 +1956,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect95" />
+           id="rect95"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1902,7 +1976,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect96" />
+           id="rect96"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1921,7 +1996,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect97" />
+           id="rect97"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1937,7 +2013,7 @@ path.combo { stroke: #7f7f7f; }
          height="80.397438"
          class="key"
          id="rect106-7-6-9-2"
-         style="fill:#f6f8fa;fill-opacity:1;stroke:#c9cccf;stroke-width:1.54611" />
+         style="fill:#f6f8fa;fill-opacity:1;stroke:#72777f;stroke-width:1.54611;stroke-opacity:1" />
     </g>
   </g>
   <g
@@ -1965,7 +2041,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect100" />
+           id="rect100"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -1984,7 +2061,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect101" />
+           id="rect101"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2003,7 +2081,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect102" />
+           id="rect102"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2022,7 +2101,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect103" />
+           id="rect103"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2041,7 +2121,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect104" />
+           id="rect104"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2060,7 +2141,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect105" />
+           id="rect105"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2079,7 +2161,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect106" />
+           id="rect106"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2098,7 +2181,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect107" />
+           id="rect107"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2117,7 +2201,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect108" />
+           id="rect108"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2136,7 +2221,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect109" />
+           id="rect109"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2155,7 +2241,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect110" />
+           id="rect110"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2174,7 +2261,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect111" />
+           id="rect111"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2195,7 +2283,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect129-7"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2221,7 +2309,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect112" />
+           id="rect112"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2241,7 +2330,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect120" />
+           id="rect120"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2265,7 +2355,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect122" />
+           id="rect122"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2286,7 +2377,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect23-9-8"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2313,7 +2404,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect25-1-4"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2340,7 +2431,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect27-1-9"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2364,7 +2455,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect126" />
+           id="rect126"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="700"
            y="105"
@@ -2389,7 +2481,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect127" />
+           id="rect127"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2410,7 +2503,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect113-6"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2438,7 +2531,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect114-3"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2466,7 +2559,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect116-1"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2494,7 +2587,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect118-7"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2518,7 +2611,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect131" />
+           id="rect131"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="84"
            y="105"
@@ -2543,7 +2637,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect134" />
+           id="rect134"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2562,7 +2657,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect135" />
+           id="rect135"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2581,7 +2677,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect136" />
+           id="rect136"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2600,7 +2697,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect137" />
+           id="rect137"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2619,7 +2717,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect138" />
+           id="rect138"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2638,7 +2737,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect139" />
+           id="rect139"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2657,7 +2757,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect140" />
+           id="rect140"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2676,7 +2777,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect141" />
+           id="rect141"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2695,7 +2797,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect142" />
+           id="rect142"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2714,7 +2817,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect143" />
+           id="rect143"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2733,7 +2837,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key held"
-           id="rect144" />
+           id="rect144"
+           style="fill:#ffb0b0;fill-opacity:1;stroke:#72777f;stroke-opacity:1" />
       </g>
       <g
          transform="translate(560,203)"
@@ -2747,7 +2852,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect145" />
+           id="rect145"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2772,7 +2878,8 @@ path.combo { stroke: #7f7f7f; }
            width="28"
            height="26"
            class="combo"
-           id="rect147" />
+           id="rect147"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="28"
            y="105"
@@ -2796,7 +2903,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key trans"
            id="rect130-3"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="140.00143"
            y="90.99942"
@@ -2821,7 +2928,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key trans"
            id="rect131-5"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="196.00143"
            y="83.99942"
@@ -2846,7 +2953,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key trans"
            id="rect132-4"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="252.00143"
            y="90.99942"
@@ -2874,7 +2981,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key trans"
            id="rect133-4"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2891,7 +2998,7 @@ path.combo { stroke: #7f7f7f; }
          height="80.397438"
          class="key"
          id="rect106-7-6-9"
-         style="display:inline;fill:#f6f8fa;fill-opacity:1;stroke:#c9cccf;stroke-width:1.54611"
+         style="display:inline;fill:#f6f8fa;fill-opacity:1;stroke:#72777f;stroke-width:1.54611;stroke-opacity:1"
          transform="translate(-2.4838982e-7)" />
     </g>
   </g>
@@ -2919,7 +3026,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect150" />
+           id="rect150"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2938,7 +3046,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect151" />
+           id="rect151"
+           style="stroke:#72777f;stroke-opacity:1" />
       </g>
       <g
          transform="translate(140,35)"
@@ -2952,7 +3061,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect152" />
+           id="rect152"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2971,7 +3081,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect153" />
+           id="rect153"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -2991,7 +3102,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect14-6-7"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="0"
            y="24"
@@ -3017,7 +3128,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect154" />
+           id="rect154"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3035,7 +3147,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect15-8-6"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="140.03049"
            y="115.00414"
@@ -3060,7 +3172,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect155" />
+           id="rect155"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3078,7 +3191,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect17-0-2"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="196.03049"
            y="108.00414"
@@ -3103,7 +3216,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect156" />
+           id="rect156"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3127,7 +3241,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect19-5-3"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="252.03049"
            y="115.00414"
@@ -3152,7 +3266,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect157" />
+           id="rect157"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3171,7 +3286,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect158" />
+           id="rect158"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3195,7 +3311,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect23-9-2"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="532"
            y="91"
@@ -3226,7 +3342,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect159" />
+           id="rect159"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3250,7 +3367,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect25-1-2"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="588"
            y="84"
@@ -3281,7 +3398,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect161" />
+           id="rect161"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3300,7 +3418,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect162" />
+           id="rect162"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3319,7 +3438,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect163" />
+           id="rect163"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3337,7 +3457,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect27-1-7"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="644.00079"
            y="115.00378"
@@ -3361,7 +3481,7 @@ path.combo { stroke: #7f7f7f; }
            height="52"
            class="key"
            id="rect29-8-2"
-           style="fill:#f6f8fa;stroke:#c9cccf;stroke-width:1" />
+           style="fill:#f6f8fa;stroke:#72777f;stroke-width:1;stroke-opacity:1" />
         <text
            x="700.00079"
            y="129.00346"
@@ -3386,7 +3506,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect168" />
+           id="rect168"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3405,7 +3526,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect169" />
+           id="rect169"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3424,7 +3546,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect175" />
+           id="rect175"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3443,7 +3566,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect176" />
+           id="rect176"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3462,7 +3586,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect177" />
+           id="rect177"
+           style="stroke:#72777f;stroke-opacity:1" />
       </g>
       <g
          transform="translate(140,147)"
@@ -3476,7 +3601,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect178" />
+           id="rect178"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3495,7 +3621,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect179" />
+           id="rect179"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3514,7 +3641,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect180" />
+           id="rect180"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3533,7 +3661,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect181" />
+           id="rect181"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3552,7 +3681,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect182" />
+           id="rect182"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3571,7 +3701,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect183" />
+           id="rect183"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3590,7 +3721,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect184" />
+           id="rect184"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3609,7 +3741,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect185" />
+           id="rect185"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3628,7 +3761,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect186" />
+           id="rect186"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3647,7 +3781,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect187" />
+           id="rect187"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3666,7 +3801,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect188" />
+           id="rect188"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3685,7 +3821,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key held"
-           id="rect189" />
+           id="rect189"
+           style="fill:#ffb0b0;fill-opacity:1;stroke:#72777f;stroke-opacity:1" />
       </g>
       <g
          transform="rotate(24,-359.1232,924.54869)"
@@ -3699,7 +3836,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect190" />
+           id="rect190"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3718,7 +3856,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect191" />
+           id="rect191"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3737,7 +3876,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key held"
-           id="rect192" />
+           id="rect192"
+           style="fill:#ffb0b0;fill-opacity:1;stroke:#72777f;stroke-opacity:1" />
       </g>
       <g
          transform="translate(560,203)"
@@ -3751,7 +3891,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect193" />
+           id="rect193"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3767,7 +3908,7 @@ path.combo { stroke: #7f7f7f; }
          height="80.397438"
          class="key"
          id="rect106-7-6"
-         style="fill:#f6f8fa;fill-opacity:1;stroke:#c9cccf;stroke-width:1.54611" />
+         style="fill:#f6f8fa;fill-opacity:1;stroke:#72777f;stroke-width:1.54611;stroke-opacity:1" />
     </g>
   </g>
   <g
@@ -3794,7 +3935,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect196" />
+           id="rect196"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3813,7 +3955,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect197" />
+           id="rect197"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3832,7 +3975,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect198" />
+           id="rect198"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3851,7 +3995,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect199" />
+           id="rect199"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3870,7 +4015,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect200" />
+           id="rect200"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3889,7 +4035,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect201" />
+           id="rect201"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3908,7 +4055,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect202" />
+           id="rect202"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3927,7 +4075,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect203" />
+           id="rect203"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3946,7 +4095,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect204" />
+           id="rect204"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3965,7 +4115,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect205" />
+           id="rect205"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -3984,7 +4135,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect206" />
+           id="rect206"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4003,7 +4155,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect207" />
+           id="rect207"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4022,7 +4175,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect208" />
+           id="rect208"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4039,7 +4193,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect209" />
+           id="rect209"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="84"
            y="105"
@@ -4062,7 +4217,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect210" />
+           id="rect210"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="140"
            y="91"
@@ -4085,7 +4241,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect211" />
+           id="rect211"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="196"
            y="84"
@@ -4108,7 +4265,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect212" />
+           id="rect212"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="252"
            y="91"
@@ -4133,7 +4291,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect213" />
+           id="rect213"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4152,7 +4311,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect214" />
+           id="rect214"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4169,7 +4329,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect215" />
+           id="rect215"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="532"
            y="91"
@@ -4192,7 +4353,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect216" />
+           id="rect216"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="588"
            y="84"
@@ -4215,7 +4377,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect217" />
+           id="rect217"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="644"
            y="91"
@@ -4238,7 +4401,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect218" />
+           id="rect218"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="700"
            y="105"
@@ -4263,7 +4427,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect219" />
+           id="rect219"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4282,7 +4447,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect220" />
+           id="rect220"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4301,7 +4467,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect221" />
+           id="rect221"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4320,7 +4487,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect222" />
+           id="rect222"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4339,7 +4507,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect223" />
+           id="rect223"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4358,7 +4527,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect224" />
+           id="rect224"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4377,7 +4547,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect225" />
+           id="rect225"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4396,7 +4567,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect226" />
+           id="rect226"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4415,7 +4587,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect227" />
+           id="rect227"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4434,7 +4607,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect228" />
+           id="rect228"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4453,7 +4627,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect229" />
+           id="rect229"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4472,7 +4647,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect230" />
+           id="rect230"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4491,7 +4667,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key trans"
-           id="rect231" />
+           id="rect231"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4510,7 +4687,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect232" />
+           id="rect232"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4529,7 +4707,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect233" />
+           id="rect233"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4548,7 +4727,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect234" />
+           id="rect234"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4567,7 +4747,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect235" />
+           id="rect235"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4586,7 +4767,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect236" />
+           id="rect236"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4605,7 +4787,8 @@ path.combo { stroke: #7f7f7f; }
            width="52"
            height="52"
            class="key"
-           id="rect237" />
+           id="rect237"
+           style="stroke:#72777f;stroke-opacity:1" />
         <text
            x="0"
            y="0"
@@ -4621,7 +4804,7 @@ path.combo { stroke: #7f7f7f; }
          height="80.397438"
          class="key"
          id="rect106-7"
-         style="fill:#ffdddd;fill-opacity:1;stroke:#c9cccf;stroke-width:1.54611" />
+         style="fill:#ffb0b0;fill-opacity:1;stroke:#72777f;stroke-width:1.54611;stroke-opacity:1" />
     </g>
   </g>
   <text
